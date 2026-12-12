@@ -32,6 +32,10 @@ Using Ant (each command should be executed in a different terminal):
 3. *ant jcm-team*  
 4. *ant monitor* **(optional)**.
 
+### New Version (December, 2026)
+
+A new an updated version of this project can be found at https://github.com/bertassi/mapc-2016.
+
 License
 ----
 
