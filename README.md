@@ -1,7 +1,7 @@
 # Source Code for MAPC 2016
 
 ### Members
-  - [Eduardo Bertassi]
+  - Eduardo Bertassi
   - [Igor C. A. de Lima]
   - [Rosalia Caya]
 
