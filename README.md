@@ -34,7 +34,7 @@ Using Ant (each command should be executed in a different terminal):
 
 ### New Version (December, 2026)
 
-A new an updated version of this project can be found at https://github.com/bertassi/mapc-2016.
+A new and updated version of this project can be found at https://github.com/bertassi/mapc-2016.
 
 License
 ----
